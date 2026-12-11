@@ -1,0 +1,5 @@
+<resources>
+    <string name="rapido_accessibility_description">
+        Detects and records visible Rapido Captain ride offers for fare analysis.
+    </string>
+</resources>
